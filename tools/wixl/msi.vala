@@ -1590,9 +1590,18 @@ namespace Wixl {
             var it = HashTableIter <string, MsiTable> (tables);
             while (it.next (out name, out table)) {
                 // like WiX, don't create tables that have no records
-                if (table.records.length () == 0 && table.sql_create != null)
-                    continue;
-                table.create (db);
+                bool skipCreation = (table.records.length () == 0 && table.sql_create != null);
+
+                if (name == "Signature" && table_app_search.records.length () > 0) {
+                    // if an AppSearch action exists we want to create a 'Signaure'
+                    // table even if its empty.
+                    // https://learn.microsoft.com/en-us/windows/win32/msi/appsearch-action?redirectedfrom=MSDN
+                    skipCreation = false;
+                }
+                
+                if (!skipCreation) {
+                    table.create (db);
+                }
             }
 
             var dir = File.new_for_path (filename).get_parent ();
