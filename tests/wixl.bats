@@ -2368,3 +2368,12 @@ EOF2
   [ "$status" -eq 0 ]
   echo "$output" | grep -q "first license"
 }
+
+@test "wixl - AppSearch with empty Signature table" {
+  cd wixl
+  run "$wixl" -o out.msi appsearch.wxs
+  [ "$status" -eq 0 ]
+
+  run "$msiinfo" tables out.msi
+  echo "$output" | grep "Signature"
+}
