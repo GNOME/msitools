@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<Wix xmlns='http://schemas.microsoft.com/wix/2006/wi'>
+  <Product
+    Name='Repro'
+    Id='*'
+    UpgradeCode='1C9i9A3F1-BC50-45EB-96E1-65FAC6250F11'
+    Language='1033'
+    Codepage='1252'
+    Version='1.0.0'
+    Manufacturer='Repro Inc.'
+  >
+    <Property Id="OLD_VERSION_FOUND">
+        <RegistrySearch Id="SearchOldRegMachine"
+                        Root="HKLM"
+                        Key="Software\Microsoft\Windows\CurrentVersion\Uninstall\{44E7D42F-8187-43B9-8738-2208D9EBEDF0}"
+                        Name="DisplayName"
+                        Type="raw" />
+    </Property>
+
+    <Condition Message="Found old keys">
+        NOT OLD_VERSION_FOUND
+    </Condition>
+
+    <Package
+      Id='*'
+      Keywords='Installer'
+      Description="repro"
+      Manufacturer='Repro Inc'
+      InstallerVersion='100'
+      Languages='1033'
+      Compressed='yes'
+      InstallScope="perMachine"
+      SummaryCodepage='1252'
+    >
+    </Package>
+
+    <Directory Id="TARGETDIR" Name="repro dir">
+        <Component Id='Repro' Guid='869D563B-8853-4C87-82AD-0366AA1D6E19'>
+            <RegistryValue
+                Root="HKLM"
+                Key="SOFTWARE\Repro"
+                Name="reprokey"
+                Type="string"
+                Value="reproval"
+                KeyPath="yes"
+            />
+        </Component>
+    </Directory>
+
+    <Feature Id='Complete' Level='1'>
+        <ComponentRef Id='Repro' />
+    </Feature>
+  </Product>
+</Wix>
