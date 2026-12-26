@@ -1,0 +1,151 @@
+# Azerbaijani translation for msitools.
+# Copyright (C) 2026 msitools's COPYRIGHT HOLDER
+# This file is distributed under the same license as the msitools package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: msitools master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/msitools/issues/\n"
+"POT-Creation-Date: 2026-11-09 07:54+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: tools/msiextract.vala:8 tools/wixl/wixl.vala:25
+msgid "Display version number"
+msgstr "Versiya nömrəsini göstər"
+
+#: tools/msiextract.vala:9
+msgid "Extract to directory"
+msgstr "Kataloqa çıxar"
+
+#: tools/msiextract.vala:10
+msgid "List files only"
+msgstr "Yalnız faylları sadala"
+
+#: tools/msiextract.vala:11
+msgid "MSI_FILE..."
+msgstr "MSI_FAYLI..."
+
+#: tools/msiextract.vala:158
+msgid "- a msi files extracting tool"
+msgstr "- msi fayllarını çıxarma aləti"
+
+#: tools/msiextract.vala:178 tools/wixl/wixl.vala:85
+msgid "Please specify input files.\n"
+msgstr "Giriş fayllarını göstərin.\n"
+
+#: tools/wixl/wixl-heat.vala:15
+msgid "Directory Ref"
+msgstr "Kataloq istinadı"
+
+#: tools/wixl/wixl-heat.vala:16
+msgid "Component Group"
+msgstr "Komponent qrupu"
+
+#: tools/wixl/wixl-heat.vala:17
+msgid "Variable for source dir"
+msgstr "Mənbə kataloqu üçün dəyişən"
+
+#: tools/wixl/wixl-heat.vala:18
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: tools/wixl/wixl-heat.vala:19
+msgid "Exclude prefix"
+msgstr "Prefiksi istisna et"
+
+#: tools/wixl/wixl-heat.vala:20
+msgid "Require package (adds <?require?> and ComponentGroupRef)"
+msgstr "Paketi tələb et (<?require?> və ComponentGroupRef əlavə edir)"
+
+#: tools/wixl/wixl-heat.vala:21
+msgid "Add Win64 Component"
+msgstr "Win64 komponenti əlavə et"
+
+#: tools/wixl/wixl-heat.vala:22
+msgid "Make wixl-specific include file"
+msgstr "wixl-ə xas daxiletmə faylı yarat"
+
+#: tools/wixl/wixl.vala:26
+msgid "Verbose output"
+msgstr "Ətraflı çıxış"
+
+#: tools/wixl/wixl.vala:27
+msgid "Output file"
+msgstr "Çıxış faylı"
+
+#: tools/wixl/wixl.vala:28
+msgid "Define variable"
+msgstr "Dəyişəni təyin et"
+
+#: tools/wixl/wixl.vala:29
+msgid "Target architecture"
+msgstr "Hədəf arxitektura"
+
+#: tools/wixl/wixl.vala:30
+msgid "Include directory"
+msgstr "Daxiletmə kataloqu"
+
+#: tools/wixl/wixl.vala:31
+msgid "System extension directory"
+msgstr "Sistem genişləndirmələri kataloqu"
+
+#: tools/wixl/wixl.vala:32
+msgid "System include directory"
+msgstr "Sistem daxiletmə kataloqu"
+
+#: tools/wixl/wixl.vala:33
+msgid "Stop after the preprocessing stage"
+msgstr "İlkin emal mərhələsindən sonra dayan"
+
+#: tools/wixl/wixl.vala:34
+msgid "Specify an extension"
+msgstr "Genişləndirmə göstər"
+
+#: tools/wixl/wixl.vala:35
+msgid "INPUT_FILE1 [INPUT_FILE2]..."
+msgstr "GİRİŞ_FAYLI1 [GİRİŞ_FAYLI2]..."
+
+#: tools/wixl/wixl.vala:43
+#, c-format
+msgid "arch of type '%s' is not supported"
+msgstr "'%s' arxitektura növü dəstəklənmir"
+
+#: tools/wixl/wixl.vala:55
+msgid "- a msi building tool"
+msgstr "- msi qurma aləti"
+
+#: tools/wixl/wixl.vala:93
+msgid "Please specify the output file.\n"
+msgstr "Çıxış faylını göstərin.\n"
+
+#: tools/wixl/wixl.vala:103
+#, c-format
+msgid "Extension of type '%s' is not supported.\n"
+msgstr "'%s' növlü genişləndirmə dəstəklənmir.\n"
+
+#: tools/wixl/wixl.vala:120
+#, c-format
+msgid "Loading %s...\n"
+msgstr "%s yüklənir…\n"
+
+#: tools/wixl/wixl.vala:130
+#, c-format
+msgid "Building %s...\n"
+msgstr "%s qurulur…\n"
+
+#: tools/wixl/wixl.vala:133
+#, c-format
+msgid "Writing %s...\n"
+msgstr "%s yazılır…\n"
+
+#: tools/wixl/wixl.vala:137
+msgid "A GLib error has occurred\n"
+msgstr "GLib xətası baş verdi\n"
