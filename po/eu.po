@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2013, 2015.
-# Asier Sarasua Garmendia <asiersarasua@ni.eus>, 2022.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2022, 2026.
 #
 msgid ""
 msgstr "Project-Id-Version: msitools master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/msitools/issues\n"
-"POT-Creation-Date: 2021-09-20 08:48+0000\n"
-"PO-Revision-Date: 2022-04-23 18:58+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/msitools/issues/\n"
+"POT-Creation-Date: 2026-11-09 07:54+0000\n"
+"PO-Revision-Date: 2026-12-26 18:58+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -18,57 +18,65 @@ msgstr "Project-Id-Version: msitools master\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: tools/msiextract.vala:10 tools/wixl/wixl.vala:25
+#: tools/msiextract.vala:8 tools/wixl/wixl.vala:25
 msgid "Display version number"
 msgstr "Erakutsi bertsio-zenbakia"
 
-#: tools/msiextract.vala:11
+#: tools/msiextract.vala:9
 msgid "Extract to directory"
 msgstr "Erauzi direktorioan"
 
-#: tools/msiextract.vala:12
+#: tools/msiextract.vala:10
 msgid "List files only"
 msgstr "Zerrendatu fitxategiak soilik"
 
-#: tools/msiextract.vala:13
+#: tools/msiextract.vala:11
 msgid "MSI_FILE..."
 msgstr "MSI_PAKETEA..."
 
-#: tools/msiextract.vala:160
+#: tools/msiextract.vala:158
 msgid "- a msi files extracting tool"
 msgstr "- msi paketea erauzteko tresna"
 
-#: tools/msiextract.vala:180 tools/wixl/wixl.vala:82
+#: tools/msiextract.vala:178 tools/wixl/wixl.vala:85
 msgid "Please specify input files.\n"
 msgstr "Zehaztu sarrerako fitxategiak.\n"
 
-#: tools/wixl/wixl-heat.vala:12
+#: tools/wixl/wixl-heat.vala:15
 msgid "Directory Ref"
 msgstr "Direktorioaren erref."
 
-#: tools/wixl/wixl-heat.vala:13
+#: tools/wixl/wixl-heat.vala:16
 msgid "Component Group"
 msgstr "Osagaiaren taldea"
 
-#: tools/wixl/wixl-heat.vala:14
+#: tools/wixl/wixl-heat.vala:17
 msgid "Variable for source dir"
 msgstr "Iturburuko direktorioaren aldagaia"
 
-#: tools/wixl/wixl-heat.vala:15
+#: tools/wixl/wixl-heat.vala:18
 msgid "Prefix"
 msgstr "Aurrizkia"
 
-#: tools/wixl/wixl-heat.vala:16
+#: tools/wixl/wixl-heat.vala:19
 msgid "Exclude prefix"
 msgstr "Baztertu aurrizkia"
 
-#: tools/wixl/wixl-heat.vala:17
+#: tools/wixl/wixl-heat.vala:20
+msgid "Require package (adds <?require?> and ComponentGroupRef)"
+msgstr "Derrigortu paketea (<?require?> eta ComponentGroupRef gehitzen du)"
+
+#: tools/wixl/wixl-heat.vala:21
 msgid "Add Win64 Component"
 msgstr "Gehitu Win64 osagaia"
 
+#: tools/wixl/wixl-heat.vala:22
+msgid "Make wixl-specific include file"
+msgstr "Sortu wixl-specific include fitxategia"
+
 #: tools/wixl/wixl.vala:26
 msgid "Verbose output"
-msgstr "Xehetasuneko irteera"
+msgstr "Irteera xehea"
 
 #: tools/wixl/wixl.vala:27
 msgid "Output file"
@@ -115,26 +123,30 @@ msgstr "'%s' motako arkitektura ez dago onartuta"
 msgid "- a msi building tool"
 msgstr "- msi paketea eraikitzeko tresna"
 
-#: tools/wixl/wixl.vala:90
+#: tools/wixl/wixl.vala:93
 msgid "Please specify the output file.\n"
 msgstr "Zehaztu irteerako fitxategia.\n"
 
-#: tools/wixl/wixl.vala:100
+#: tools/wixl/wixl.vala:103
 #, c-format
 msgid "Extension of type '%s' is not supported.\n"
 msgstr "'%s' motako hedapena ez da onartzen.\n"
 
-#: tools/wixl/wixl.vala:117
+#: tools/wixl/wixl.vala:120
 #, c-format
 msgid "Loading %s...\n"
 msgstr "%s kargatzen...\n"
 
-#: tools/wixl/wixl.vala:127
+#: tools/wixl/wixl.vala:130
 #, c-format
 msgid "Building %s...\n"
 msgstr "%s eraikitzen...\n"
 
-#: tools/wixl/wixl.vala:130
+#: tools/wixl/wixl.vala:133
 #, c-format
 msgid "Writing %s...\n"
 msgstr "%s idazten...\n"
+
+#: tools/wixl/wixl.vala:137
+msgid "A GLib error has occurred\n"
+msgstr "GLib errore bat gertatu da\n"
