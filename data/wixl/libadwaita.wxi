@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?require fribidi.wxi?>
+<?require gettext.wxi?>
+<?require glib2.wxi?>
+<?require graphene.wxi?>
+<?require gtk4.wxi?>
+<?require pango.wxi?>
+<Include xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <DirectoryRef Id="INSTALLDIR">
+      <Directory Id="dir028BCBB97FAC42DD99EB09E754D40F69" Name="bin">
+        <Component Win64="$(var.Win64)" Id="cmpDC508B3CE4C73A15FB6F1D3A1826CF81" Guid="*">
+          <File Id="fil8DE3A168235EB9A8C7C5C3225AEA5052" KeyPath="yes" Source="$(var.SourceDir)/bin/adwaita-1-demo.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp0024E9387706C0CB5EFAB06B3D6C24DC" Guid="*">
+          <File Id="fil27BBA0CE58B9D0E260F7E66399194D38" KeyPath="yes" Source="$(var.SourceDir)/bin/libadwaita-1-0.dll"/>
+        </Component>
+      </Directory>
+      <Directory Id="dirE609B61EBF652242C51CCAE3BACCDC0A" Name="share">
+        <Directory Id="dir4D734A2446A0D6D015214F01546C58E4" Name="applications">
+          <Component Win64="$(var.Win64)" Id="cmpAC26B0438057D293DDFC7A8B49917792" Guid="*">
+            <File Id="filE62FE04773C9C302427B7A3C740123F9" KeyPath="yes" Source="$(var.SourceDir)/share/applications/org.gnome.Adwaita1.Demo.desktop"/>
+          </Component>
+        </Directory>
+        <Directory Id="dirE55C63C1CE19EE77E8765738957D23A5" Name="icons">
+          <Directory Id="dir1166CB3C05F42065E601E99D45F0E67D" Name="hicolor">
+            <Directory Id="dir5A3B8F2A0BDE45A7831D82D272C3D9BC" Name="scalable">
+              <Directory Id="dirCCAF6188D0FBFAEF7B5AEC366DAEEB6C" Name="apps">
+                <Component Win64="$(var.Win64)" Id="cmp42F14251E2E09047A83E9BC5178C94D3" Guid="*">
+                  <File Id="fil3EAB2FEC086AAB96642262EC2EFBAFDD" KeyPath="yes" Source="$(var.SourceDir)/share/icons/hicolor/scalable/apps/org.gnome.Adwaita1.Demo.svg"/>
+                </Component>
+              </Directory>
+            </Directory>
+            <Directory Id="dir2DA300005F00BCEC80320E76DA68696E" Name="symbolic">
+              <Directory Id="dirCEA7C757AED0ABD80795CD05B709D8D1" Name="apps">
+                <Component Win64="$(var.Win64)" Id="cmp39155E7BB1B33BC776C067F0868B8931" Guid="*">
+                  <File Id="fil485AD67F61C5A2C9D8FB297F73879F01" KeyPath="yes" Source="$(var.SourceDir)/share/icons/hicolor/symbolic/apps/org.gnome.Adwaita1.Demo-symbolic.svg"/>
+                </Component>
+              </Directory>
+            </Directory>
+          </Directory>
+        </Directory>
+        <Directory Id="dir986DF4A9EDE0272427408CF01CC1D5E2" Name="metainfo">
+          <Component Win64="$(var.Win64)" Id="cmpC8F6B2D1AEB1114EDCE4E4134E129033" Guid="*">
+            <File Id="filE24A1901EEC700999B0EB507AFD56913" KeyPath="yes" Source="$(var.SourceDir)/share/metainfo/org.gnome.Adwaita1.Demo.metainfo.xml"/>
+          </Component>
+        </Directory>
+      </Directory>
+    </DirectoryRef>
+  </Fragment>
+  <Fragment>
+    <ComponentGroup Id="CG.libadwaita">
+      <ComponentGroupRef Id="CG.fribidi"/>
+      <ComponentGroupRef Id="CG.gettext"/>
+      <ComponentGroupRef Id="CG.glib2"/>
+      <ComponentGroupRef Id="CG.graphene"/>
+      <ComponentGroupRef Id="CG.gtk4"/>
+      <ComponentGroupRef Id="CG.pango"/>
+      <ComponentRef Id="cmpDC508B3CE4C73A15FB6F1D3A1826CF81"/>
+      <ComponentRef Id="cmp0024E9387706C0CB5EFAB06B3D6C24DC"/>
+      <ComponentRef Id="cmpAC26B0438057D293DDFC7A8B49917792"/>
+      <ComponentRef Id="cmp42F14251E2E09047A83E9BC5178C94D3"/>
+      <ComponentRef Id="cmp39155E7BB1B33BC776C067F0868B8931"/>
+      <ComponentRef Id="cmpC8F6B2D1AEB1114EDCE4E4134E129033"/>
+    </ComponentGroup>
+  </Fragment>
+</Include>
+<?ignore generated with msitools 0.106.189-f444-dirty ?>
+<?ignore build-native/tools/wixl/wixl-heat -i --var var.SourceDir -p /usr/x86_64-w64-mingw32/sys-root/mingw/ --directory-ref INSTALLDIR --win64 --component-group CG.libadwaita --require fribidi --require gettext --require glib2 --require graphene --require gtk4 --require pango ?>

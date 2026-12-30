@@ -1,0 +1,6 @@
+--require fribidi
+--require gettext
+--require glib2
+--require graphene
+--require gtk4
+--require pango

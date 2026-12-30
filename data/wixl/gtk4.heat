@@ -1,0 +1,9 @@
+--require cairo
+--require gdk-pixbuf
+--require glib2
+--require graphene
+--require gstreamer1
+--require gstreamer1-plugins-base
+--require gstreamer1-plugins-bad-free
+--require libepoxy
+--require pango

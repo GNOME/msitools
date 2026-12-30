@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?require cairo.wxi?>
+<?require gdk-pixbuf.wxi?>
+<?require glib2.wxi?>
+<?require graphene.wxi?>
+<?require gstreamer1.wxi?>
+<?require gstreamer1-plugins-base.wxi?>
+<?require gstreamer1-plugins-bad-free.wxi?>
+<?require libepoxy.wxi?>
+<?require pango.wxi?>
+<Include xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <DirectoryRef Id="INSTALLDIR">
+      <Directory Id="dir0C35D1307F0726969D84A20B3C2F64B8" Name="bin">
+        <Component Win64="$(var.Win64)" Id="cmp64080060268C42ED3DC88E75E1EB7010" Guid="*">
+          <File Id="fil46B8CFE896EC04AB0E531B20D0A12613" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-builder-tool.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp3D7316A1AB84168C2CA6D42CE833DE1D" Guid="*">
+          <File Id="fil35A52DF75EC1107CC7F2B724668D6B3E" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-demo-application.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp9A4362739BB909AABF90FD23658AB54F" Guid="*">
+          <File Id="filC22BF6DFFA337DAAFE6257A264D4F5C2" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-demo.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmpA5E8066EC8FC5E8F2E7EC710BA137BCB" Guid="*">
+          <File Id="fil16D7739A786C69097B1232F8C818C52F" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-image-tool.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp043C5BFAF0219E2FC0BF4664475CCDE9" Guid="*">
+          <File Id="fil87D0EDFB5CFA24E40F2D7E32D9AA21C0" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-node-editor.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmpABB951FEB3216D8B8D725C8FAFCB46CE" Guid="*">
+          <File Id="fil85452F98CA5ABFBBF834B549BAAC820D" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-path-tool.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp9049F10965E0C7FC9B8230CAED5C9411" Guid="*">
+          <File Id="filDAE3B431BE764198A0AC52219AC79C60" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-print-editor.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmpB865BC6E672BB459BE5DEA6FF2D358CB" Guid="*">
+          <File Id="filBA604C9821261398A12511FF7822F97D" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-query-settings.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmpDE48F9369EDA071E42B93AF73A229D06" Guid="*">
+          <File Id="filDCE8D77FE681ECB14A573733B04B11C6" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-rendernode-tool.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp04E5070DDEF660C05386FDAC1CA3A30B" Guid="*">
+          <File Id="fil85C9258842BDD33FCAAE90EB199789E2" KeyPath="yes" Source="$(var.SourceDir)/bin/gtk4-widget-factory.exe"/>
+        </Component>
+        <Component Win64="$(var.Win64)" Id="cmp97DE8802776092B3AE4A29438D4716A3" Guid="*">
+          <File Id="fil3F709236260593B33274F466ABF63342" KeyPath="yes" Source="$(var.SourceDir)/bin/libgtk-4-1.dll"/>
+        </Component>
+      </Directory>
+      <Directory Id="dirAF73DCAA5B7E3536D2524A58E21D9102" Name="share">
+        <Directory Id="dirBAFE17392938061A355F24D811E8D3A6" Name="gettext">
+          <Directory Id="dirB99B2CAD81EB6B5B5B5757678A34B804" Name="its">
+            <Component Win64="$(var.Win64)" Id="cmp6E032721A2A1DCA15CA8B3CDCD0BDDC7" Guid="*">
+              <File Id="filAE40EFCA39E8CE2FE46D27F72F825A15" KeyPath="yes" Source="$(var.SourceDir)/share/gettext/its/gtk4builder.its"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpC9DB8C4A971C8FD8A214DED59290DA87" Guid="*">
+              <File Id="filCBBD43A7C0B0A40D6476A0C00D0A5DD0" KeyPath="yes" Source="$(var.SourceDir)/share/gettext/its/gtk4builder.loc"/>
+            </Component>
+          </Directory>
+        </Directory>
+        <Directory Id="dir5D0F9FCCCBB39BF1B0F1D241D81AA7A1" Name="glib-2.0">
+          <Directory Id="dir10A82775210768D54F73E4E923DDB211" Name="schemas">
+            <Component Win64="$(var.Win64)" Id="cmp6C62E091C9FF0E619A9836FB85D81A7A" Guid="*">
+              <File Id="filA92C32AB50BD7E8552E44F110BC93168" KeyPath="yes" Source="$(var.SourceDir)/share/glib-2.0/schemas/org.gtk.Demo4.gschema.xml"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp67C2C2AC46A25812C15D093847B6CA78" Guid="*">
+              <File Id="fil67AFB2CCF5A10F453A78525DAA229855" KeyPath="yes" Source="$(var.SourceDir)/share/glib-2.0/schemas/org.gtk.gtk4.Inspector.gschema.xml"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp2A45D28067BB8B507B238BBEA31D2568" Guid="*">
+              <File Id="fil5C67644DB4CA8587CD820073F87DBFC2" KeyPath="yes" Source="$(var.SourceDir)/share/glib-2.0/schemas/org.gtk.gtk4.Settings.ColorChooser.gschema.xml"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpEC5864159EE13816B503EFAF643D79A2" Guid="*">
+              <File Id="fil5F41DE43B8F0F4C583E982BCB60A932A" KeyPath="yes" Source="$(var.SourceDir)/share/glib-2.0/schemas/org.gtk.gtk4.Settings.Debug.gschema.xml"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp513DB909340F586944E5E4A1E82FE199" Guid="*">
+              <File Id="fil3B5417DBD2558F610A121D031787F53E" KeyPath="yes" Source="$(var.SourceDir)/share/glib-2.0/schemas/org.gtk.gtk4.Settings.EmojiChooser.gschema.xml"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp8852A956AED73C62E6F7128C0A769121" Guid="*">
+              <File Id="fil488EC3CDE4356351A77958F34B9C9403" KeyPath="yes" Source="$(var.SourceDir)/share/glib-2.0/schemas/org.gtk.gtk4.Settings.FileChooser.gschema.xml"/>
+            </Component>
+          </Directory>
+        </Directory>
+        <Directory Id="dir8426232D77FE6F98F4CACAA30BCEE165" Name="gtk-4.0">
+          <Directory Id="dir5E31D3E6D004BC5129C3025D1E4F305B" Name="emoji">
+            <Component Win64="$(var.Win64)" Id="cmpE247476EE3A4E39411968A8247F953A2" Guid="*">
+              <File Id="fil078A880D00C0051E634A1AC72EFF234C" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/bn.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp7463F7F062B4900EA6B9F5C47C158CC5" Guid="*">
+              <File Id="filF83A141B811D5482CC120CB6F8FDE95A" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/da.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp52FDAD38DBCE216A91471E5E47B9ABF5" Guid="*">
+              <File Id="fil112170BF97EFE18BE866B4F0100A0AB1" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/de.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp50125EE903CB9CA579A50CE98C6457AE" Guid="*">
+              <File Id="fil78E2D4B1817822009E7D787D75FAAC77" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/es.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp5B22E42602F60729EF195D8D09FE50A7" Guid="*">
+              <File Id="fil31C9FAD16D6075C210BB5754C993CE4F" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/et.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpDDB49DBB5FD10F337C4CF04FCCA30E69" Guid="*">
+              <File Id="fil6D151546F727D039DB4E51CFD6B717B0" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/fi.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp366A41851783D435C7BFD0B9E55DC750" Guid="*">
+              <File Id="filFD5D02F65AAA60055EE1BED7A126AB5B" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/fr.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp7F7F024A3802A95952E370BA600533BD" Guid="*">
+              <File Id="fil9A2FD011B08973AEE2EE5A36F755B05A" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/hi.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp7BC1D98AAC532C85050FCE56715A0DF4" Guid="*">
+              <File Id="fil81003672FF0246A4FD75A8E1633D9E9A" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/hu.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpDE960145E9CFE85AA0175F2C1E5C371C" Guid="*">
+              <File Id="fil739B19E364D16D86E6843F9E64185AE0" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/it.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp949EAA16601BA5EDE82228A3B041C17A" Guid="*">
+              <File Id="fil5BA2C46905A814D166B4CBA71B27303E" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/ja.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpAC38F32C3B67E171239AE2C47BFD549B" Guid="*">
+              <File Id="fil45E557258767085D232F95E0B41A2285" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/ko.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpDC3A3C7A11F5F48481A0707AD7AF9791" Guid="*">
+              <File Id="fil53DC7774F4AE3D69E63449B3F13170ED" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/lt.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp4971902A9B5630622F701EA2C745ACCB" Guid="*">
+              <File Id="filD3F45200DFDE06B8C81C5E2C59157B2D" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/ms.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpA75E9170E053B4A2B7CEFDB347179502" Guid="*">
+              <File Id="fil7D891B1D9E392EA9E1419062F2465B29" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/nb.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp1FCEBD8480FE8002D2356B2B3A350941" Guid="*">
+              <File Id="filA006C6DF154E23AB26F5FCEAD832EC92" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/nl.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp084F9F0CE70391C113D172435B5000B9" Guid="*">
+              <File Id="fil8EF571F903C75BA3963F8A565D364103" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/pl.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpE884792C21C6CDC3CBE24ABD627BBC82" Guid="*">
+              <File Id="fil55C27763C17E25DB25977EA674FA2169" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/pt.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp4C5F1DDC22E4D2AF2B498AEA9B97F26E" Guid="*">
+              <File Id="fil1437A3B13BA33CA11269994A30949B29" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/ru.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp83FAE84FE81D50FDB48F09F48D4E7DC0" Guid="*">
+              <File Id="fil3DF8CA3016D451BBC483106CF9FF7AE9" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/sv.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpAE80204C50AA2EC27569B9008655D152" Guid="*">
+              <File Id="filC9D44E7AC85FD0D22F13FB7C8C816F1C" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/th.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmpEC3A1275C96385C5905284C1D6FB7111" Guid="*">
+              <File Id="fil72440EB527ECC756C0CCC988DD61F811" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/uk.gresource"/>
+            </Component>
+            <Component Win64="$(var.Win64)" Id="cmp20120CEB5AEB4C6A8B9063A8C95EA82F" Guid="*">
+              <File Id="filF1CBFFFA5DB2CA3C2AD298AF144FF89B" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/emoji/zh.gresource"/>
+            </Component>
+          </Directory>
+          <Component Win64="$(var.Win64)" Id="cmp839D46AAF3D42C109ECB919141483130" Guid="*">
+            <File Id="fil79EA41129D58168814E772E21510D881" KeyPath="yes" Source="$(var.SourceDir)/share/gtk-4.0/gtk4builder.rng"/>
+          </Component>
+        </Directory>
+        <Directory Id="dir26B1923AF62712402D3E45030E100CC7" Name="locale">
+          <Directory Id="dir366DA7382CB06591E3C8D02942A05DF3" Name="ab">
+            <Directory Id="dirDCBFB9D8F30FE16D18448665F11F12E9" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpCBE12909DF8C3A28B789F0D06DBF4C40" Guid="*">
+                <File Id="fil43E0F66B8CE63EAE65CBB4F0A449FAEC" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ab/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirB985774C34B9EAEB6D056EF8E5EC07EE" Name="af">
+            <Directory Id="dir033EA0F4915F0802899791E2C1069D97" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp45BE989C7CEB9632D5BFABB3B3B4D5FD" Guid="*">
+                <File Id="filA5314927BE65B341C91175BEF5097D3A" KeyPath="yes" Source="$(var.SourceDir)/share/locale/af/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir4B210625CE49B89A87E184C7755BCB1E" Name="am">
+            <Directory Id="dir992EDE66C7F4CB3EBEE0E4DE5B302BB7" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpEE5C60DA7D7BADB359799593ABEC1575" Guid="*">
+                <File Id="filA7B3FF998695F1D4904AA5686DDD60FF" KeyPath="yes" Source="$(var.SourceDir)/share/locale/am/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2622A30BEF75039AA1411FF74B55D19F" Name="an">
+            <Directory Id="dirE12F3823901C4E6B2B5DBDA03B38CB42" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp0C1DA4CA38F06690AC476DB80A5A697A" Guid="*">
+                <File Id="fil9CE728E9EC0C5B2720D4913E9E6D7B19" KeyPath="yes" Source="$(var.SourceDir)/share/locale/an/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir9F9B21A262D86AB477A6FF2543D8C4E4" Name="ang">
+            <Directory Id="dirF4D53E791D0E595592AF7FDEC3231E8F" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp5F4809A8096BD7EC47AAD21CD1D21573" Guid="*">
+                <File Id="filA83ADD474A987B948458E7E3EAED4C91" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ang/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir6463A39D479927DD71C5400DD76CC1B8" Name="ar">
+            <Directory Id="dir57C0909419203A5786C0150B6CD7DF23" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpB38DB24F30EEB9E4A424F82F09A1C383" Guid="*">
+                <File Id="filDF5C5F055B257E05708B9188D1E41874" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ar/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir61D32C44A9B50FEC8A9ADA25107CAEB2" Name="as">
+            <Directory Id="dirB01FA23272655F238276CEEFB9077E9F" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE82745B0A4EFDF9D9C03ABCE6E18E3CD" Guid="*">
+                <File Id="filB35D533398E804212A43C5DD132D2F69" KeyPath="yes" Source="$(var.SourceDir)/share/locale/as/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirC0781B3BA5BD2A533F971C78FAC59512" Name="ast">
+            <Directory Id="dir15A95E940644B0AEC706FE397279359E" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp91CA9F402FED87FB74E30CFC65EAB425" Guid="*">
+                <File Id="fil2173BA2DAAF0BC83BB3C70942CA69B10" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ast/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirC3F270DE173617D2A5821D1EC6E466A5" Name="az">
+            <Directory Id="dir47C8A957AB065DF7430FCDBDA14F1372" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp422033614545C4EC9E2C4147A73D02C5" Guid="*">
+                <File Id="filE49C47931350A107C47C2220A00EF7D2" KeyPath="yes" Source="$(var.SourceDir)/share/locale/az/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirEE94BCC25C0D92358AD052748A14FE5C" Name="az_IR">
+            <Directory Id="dir52C5E19D96CF0333FB0B242D0BAAA081" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpAF980E9B82F545C5DCCAA4F854FA2629" Guid="*">
+                <File Id="filA1539291633A84EBAF3952857D8B3ADB" KeyPath="yes" Source="$(var.SourceDir)/share/locale/az_IR/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir63A589EAF6485F038229CEE2BFD51A5C" Name="be">
+            <Directory Id="dirD5DAB87EF281205B39232ABFAB33ABF3" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp30DDBEE3BC526EBFB1889577DDE26166" Guid="*">
+                <File Id="filA3B3801B77E05C328265BA84D0A4D0B7" KeyPath="yes" Source="$(var.SourceDir)/share/locale/be/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir1E8A777E7C009418C52BA73231790A5C" Name="be@latin">
+            <Directory Id="dirB46ECF7D23DB72725A601C3A5CF7EDA0" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp14FF5AF9422F420D7B5DF2E4F1E78B65" Guid="*">
+                <File Id="filE12F93954184CF6EB1B7499FC2D1F2EF" KeyPath="yes" Source="$(var.SourceDir)/share/locale/be@latin/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirA575B4FD2AD0397B637D850F00140F6B" Name="bg">
+            <Directory Id="dir69B547E02001C471757D45A3CC51E81B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp277FBA9D8D1448D07C0426E1D3B36A74" Guid="*">
+                <File Id="filA94D6672B774965D9DF8B86DEB8BFB56" KeyPath="yes" Source="$(var.SourceDir)/share/locale/bg/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir28FA5BA72C594005CE8FE81DF8795934" Name="bn">
+            <Directory Id="dir30832819C36F66A10FFEE8FD3792A544" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp742BF7CE5397816AE6DD3BC5688A3ECB" Guid="*">
+                <File Id="fil96A3FE07148F1CE5141D7B46EA3A387F" KeyPath="yes" Source="$(var.SourceDir)/share/locale/bn/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir35CECE03675730122E5F10A5AD625C6A" Name="bn_IN">
+            <Directory Id="dirB44AB738720B0E87766639C1123F75CD" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp9ACD76068FDE25BCF60F92FD2732378A" Guid="*">
+                <File Id="filDA608D0A7583700F48163EA97FCD7EB5" KeyPath="yes" Source="$(var.SourceDir)/share/locale/bn_IN/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir5F81B8C01ABDCE4F886F349F633D7BFE" Name="br">
+            <Directory Id="dir39A0B3AF24D7602C1646EC933C2CA4FF" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE0CB048265CCFF65ABBC45D47EDB9B66" Guid="*">
+                <File Id="fil1CE0D1D1DEC3369605A6686B697667A8" KeyPath="yes" Source="$(var.SourceDir)/share/locale/br/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir0AE62F38A258B29FE4A42C5041219C41" Name="bs">
+            <Directory Id="dirE7FE3BDE48A5DCAB14BF6EA2F5DA74BA" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp26DF290182E8B2EA66AF4694F55618C2" Guid="*">
+                <File Id="fil7501139DBFC710568CB9630AB30F8594" KeyPath="yes" Source="$(var.SourceDir)/share/locale/bs/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir8E9AE1ABC6066B4B281A57EBE5C5FCB6" Name="ca">
+            <Directory Id="dir77FFD586AA17C65012459A7BD670956C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp7F989F5A7E6C8C1544C4669A7834D4B6" Guid="*">
+                <File Id="fil4F884B0D8F0F10A405E32CCA96770890" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ca/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir7C95EDEA6B58AC9567D3F8A7A30F050F" Name="ca@valencia">
+            <Directory Id="dir9377C6804F99F698F265D8845EB1F9EC" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp267225628AA6BB724858F4B2FCD4AC48" Guid="*">
+                <File Id="fil79C76210BA685DDA89A7A4EA9D03D0EB" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ca@valencia/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir4AD094346DB2F25765DFCC5761F7C526" Name="crh">
+            <Directory Id="dirB628C84FD48A014AB69B25C3761365DB" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp7066F8E91DF4D6D2E8D302BFFE3E6310" Guid="*">
+                <File Id="filA5D541E3EA3A20B3C48F4E243B8D1243" KeyPath="yes" Source="$(var.SourceDir)/share/locale/crh/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirDAFA1C8AB7E5F7CB88798CFEF0069D62" Name="cs">
+            <Directory Id="dirA1D32E0157CDD5ED4AD912D34629A74E" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp11B87E7E42C627B53291825A9F294BB7" Guid="*">
+                <File Id="fil458BC8C3D996A4C7B1DEB7B4AB5DCDA8" KeyPath="yes" Source="$(var.SourceDir)/share/locale/cs/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir04CB70688C7AAA3B59A84A67C7110C64" Name="cy">
+            <Directory Id="dir86C4307F14A622FB9464E716690F0AE1" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp45E53DF8681A67FE9AC4CD936FE320A7" Guid="*">
+                <File Id="fil518B18A9B49C19520BBD2C219CF9AE9B" KeyPath="yes" Source="$(var.SourceDir)/share/locale/cy/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir6662D6E3E91460F102C079B1E135EC07" Name="da">
+            <Directory Id="dir7F9C3D213C33815CF865012B476173EB" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp269800883ECF516193F464FEBA7C7C91" Guid="*">
+                <File Id="fil8FA59CB83DB6D7D23A01A9565A26FD5F" KeyPath="yes" Source="$(var.SourceDir)/share/locale/da/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir893E8E165841CB92AFF427DB5098D199" Name="de">
+            <Directory Id="dirED112A72AD40E3F808C7AAA49A36935A" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp7B1B35A5A8C03E79C830C5F8BBCD3C83" Guid="*">
+                <File Id="filF33754B4324F822D3CC4DE6B7A8AD2B3" KeyPath="yes" Source="$(var.SourceDir)/share/locale/de/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirB746E4DBCB70D21A3DB3A56BD339C171" Name="dz">
+            <Directory Id="dirAA1EA62C2E0453CCA6FA14B517D578D2" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpBACB5D742B68988319047C5CC26F78AB" Guid="*">
+                <File Id="fil5E8683B90E293DDFBF5619D898D07A18" KeyPath="yes" Source="$(var.SourceDir)/share/locale/dz/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirA8EC361A35FD55E05A84B11760E6B9B3" Name="el">
+            <Directory Id="dir7FA0EC067DB39E22C994EF1DCF035807" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp79D6034823813A049BBA1C7B7820A0F8" Guid="*">
+                <File Id="fil8FF89E12092B2FCAE56A520874EF5DCB" KeyPath="yes" Source="$(var.SourceDir)/share/locale/el/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirF67F07362F7383956A21310236EC8104" Name="en">
+            <Directory Id="dirCEEB85B63D724BC485DED893E53E5728" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpD25DD6165EFC80EB46C99235CA128695" Guid="*">
+                <File Id="fil29275020E420EAD41BEDA00036B0A525" KeyPath="yes" Source="$(var.SourceDir)/share/locale/en/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir008B88F68B8865479331A99D4E499EB5" Name="en@shaw">
+            <Directory Id="dir96ABD92B09F5B3CA77A3167714A9AF0F" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpA2437035468FB5E7E925DD2B296AACAD" Guid="*">
+                <File Id="fil65EF760118835AB4F6756F108269CF61" KeyPath="yes" Source="$(var.SourceDir)/share/locale/en@shaw/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirF889F1C6C6D95CB3FDDF8BA3632B777B" Name="en_CA">
+            <Directory Id="dir6686F8D3FD300E64C2CFF2CCC9CDBC9A" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp9FE943B9D228898F3B0D5555110CF668" Guid="*">
+                <File Id="filE08FC7944E1793355E4D9497BC290125" KeyPath="yes" Source="$(var.SourceDir)/share/locale/en_CA/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirB8F6498F8D3D7C6A49CA6CB98D855635" Name="en_GB">
+            <Directory Id="dir6A8323B44A320FB3A57AC2202F81B0A9" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp489A1FEECFE0DDEF49F7462FA92649F1" Guid="*">
+                <File Id="filF5C1C2943F0B8EA20D63854F7CCA7C08" KeyPath="yes" Source="$(var.SourceDir)/share/locale/en_GB/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir9C3B777571A73A6BA2527B73D0622AF6" Name="eo">
+            <Directory Id="dirDBAE8D43BC08A06FB63F222624225687" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpF31F93FE0ABE3F3AB0BA12DC1CE0EC21" Guid="*">
+                <File Id="fil0F473616DDDB1CA0266013EFCE3D7C26" KeyPath="yes" Source="$(var.SourceDir)/share/locale/eo/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir6D8EDEF0C9A2A8B47441B0D3A60108B7" Name="es">
+            <Directory Id="dir25FB8894942779E78F5D1CAC6BF1C54B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpBFE3B83531F36F368F2C7F9E73CF5A1D" Guid="*">
+                <File Id="fil88B091589AAA123FC21EDE2608D2D937" KeyPath="yes" Source="$(var.SourceDir)/share/locale/es/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirF59F99C19F48CA08BF5BABF46223D4F4" Name="et">
+            <Directory Id="dir569DD0E252002742E860D5F6FB009F8C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpFB790AF5C49303D80A264551F09F47F3" Guid="*">
+                <File Id="filB7D5FDEF8EC97AE84964C3D599ED5F86" KeyPath="yes" Source="$(var.SourceDir)/share/locale/et/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir7986506F0C70E38D33B5772A33D29D6D" Name="eu">
+            <Directory Id="dir75D30D2654E7A0C1BEB8A35B4D53E771" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE7FC0EB7654E3F22F0AC247CB2C3E44F" Guid="*">
+                <File Id="fil9435324920B89AEB93EA00BD4F76F339" KeyPath="yes" Source="$(var.SourceDir)/share/locale/eu/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirBCE47F52BE59786B2AD878C25617EDE5" Name="fa">
+            <Directory Id="dir8773544E39572E7EAAFD62A2142086DD" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp3FFD579FF20D0625F8B3DF19E0FE7CB0" Guid="*">
+                <File Id="filFAC7D3F179932D62AEEEA2B5481D9397" KeyPath="yes" Source="$(var.SourceDir)/share/locale/fa/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir90FA250825230D42F73313918F7C4279" Name="fi">
+            <Directory Id="dirF99FC44CE6935C2BBA0429C9A9CA4752" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp858FD45ADC93F2688976F6BB0627C3C5" Guid="*">
+                <File Id="filFB97A8E24D9328050130567ACA8DDD49" KeyPath="yes" Source="$(var.SourceDir)/share/locale/fi/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirDF068B71DE15FF91205315700E0FAFE0" Name="fr">
+            <Directory Id="dirEA555025E9833EA0431D52618858DD26" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpB3F9B4D67E183A1D593AF31A12CF20A4" Guid="*">
+                <File Id="fil39187AEDBD457B5F3EDB3CB04027272B" KeyPath="yes" Source="$(var.SourceDir)/share/locale/fr/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir0895F400B602A7D77C5210E2CBBFE84F" Name="fur">
+            <Directory Id="dirF3F73B390E7B5C29AC419CD8604F6299" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpD96A43AA2FC70E6F56A8F569357A08F6" Guid="*">
+                <File Id="fil87C65BF75C19419033395A0389BA3070" KeyPath="yes" Source="$(var.SourceDir)/share/locale/fur/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2AD8F7E5249F3ECA4B36636333522120" Name="ga">
+            <Directory Id="dirB57F1BD0B1F14B82E1BA3C832098267D" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp26A8E70A7C0BF64F3B0F986793D9E36C" Guid="*">
+                <File Id="fil3C072681554D9DFEE32A5F2982CA9FB4" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ga/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir3120B6B4CC0C3489EE1BD6C797F78763" Name="gd">
+            <Directory Id="dirEB31E3F205A70453861FAB110DC61117" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp8EBA0D63866137B0B9044A0824203A9D" Guid="*">
+                <File Id="filA9016B1BB94EE0DA3BFBDF36398FD765" KeyPath="yes" Source="$(var.SourceDir)/share/locale/gd/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirC01A75F8E4E03104612DBD890AD5CB61" Name="gl">
+            <Directory Id="dir5FDA2944AAD4419CEEBF02796A979031" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE83AD1027BAE87C2E0D00A83D2C95352" Guid="*">
+                <File Id="fil393068981E8A07288FCF9C1F01D8FEEB" KeyPath="yes" Source="$(var.SourceDir)/share/locale/gl/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir9137894CBDD3F74E337662853DBA95C0" Name="gu">
+            <Directory Id="dir901E2F97AC2E0D60F864F847A14B255F" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp11D8FCD1AC34BD10CAEAB86577A7BC34" Guid="*">
+                <File Id="fil36A8ACB26084D7D7216444D367FBB4A6" KeyPath="yes" Source="$(var.SourceDir)/share/locale/gu/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirF6E4DEE2063D0E7BB99C42E1D631C895" Name="he">
+            <Directory Id="dir172FBB6A85687AC261F00D447639016F" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp42257C56F226C7F25CBBF3CBB181B6FC" Guid="*">
+                <File Id="fil31FE651A9533002600822E7852492B33" KeyPath="yes" Source="$(var.SourceDir)/share/locale/he/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir5CFEB4C4287618714B3FD91238BB5657" Name="hi">
+            <Directory Id="dir8D52D7D9C5AD64701F26C1F09A7D7581" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpEF1E2E28D17AE9701E507F04F81E72A6" Guid="*">
+                <File Id="fil53831DDA7F6DAC1CC5584306A9DBB139" KeyPath="yes" Source="$(var.SourceDir)/share/locale/hi/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirD8C2C963EBF5D8324997ADD787A44EA4" Name="hr">
+            <Directory Id="dir73A5CA8A14D22EB27895124C0153A9B1" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp88FF2418AE87E1FF4C957DAF698577C6" Guid="*">
+                <File Id="filF0852D5ADE161F871CFBFDE0025A3A2B" KeyPath="yes" Source="$(var.SourceDir)/share/locale/hr/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2B16ABE82E82C80441C233C810939A88" Name="hu">
+            <Directory Id="dirCBFF0EEFAFA32FA3B790A1D9F5A23B89" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp62EB49E613C46C83641E7E939FB1F2F4" Guid="*">
+                <File Id="fil3D53CB351ED2DDCA695D39E427D11E3E" KeyPath="yes" Source="$(var.SourceDir)/share/locale/hu/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2FC1D36FAA31E5305F349DF40C0CAB87" Name="hy">
+            <Directory Id="dirC4741157B63D6D937B59B356C398062B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpB4C056CDC34F173CBFBC8323416D99CA" Guid="*">
+                <File Id="filEDDD3012DC67F55FA1CE01D0D194E7A3" KeyPath="yes" Source="$(var.SourceDir)/share/locale/hy/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2D0D2334058022958DFC6B19FD36AA09" Name="ia">
+            <Directory Id="dir3F71D145EF873E5CA0F4F262B541158B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpDA9B723988EF27D55EADF88E79CE6ED1" Guid="*">
+                <File Id="fil2AA3A20D93A003100D39E4D38F667D3C" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ia/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir6E3A98808B54D1FD4857E2E1A91B01D4" Name="id">
+            <Directory Id="dir77BA42B8FE96F7958C22A9E1DB25F7F3" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp848C21418A07AE7A19B7807853545865" Guid="*">
+                <File Id="fil12CE02A80F08A0B3CC9AA2135690B6DF" KeyPath="yes" Source="$(var.SourceDir)/share/locale/id/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir4E112DC231C8112E97761C127B41976F" Name="ie">
+            <Directory Id="dir94A06E07FFCF3D111F9C834B450F7E09" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp61BA3EBF8F18CBF781050FAA807B9EF6" Guid="*">
+                <File Id="fil65B5617005E99D71FFAF834B3BD20407" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ie/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2F1123C5617D7BB4A4038445148B6FBF" Name="io">
+            <Directory Id="dir0AE17A4099B2521F6035BA191D1D3DE7" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE0C59D370C1A7C56A1C4DBEAE900FBDB" Guid="*">
+                <File Id="fil40CFCBF89E9F934F7AFDDC3469152516" KeyPath="yes" Source="$(var.SourceDir)/share/locale/io/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir18CE5712B31A1EC7C1F2ED8A04C9AA9E" Name="is">
+            <Directory Id="dirA45BBDB6B6EA6806F5D581396F16511B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp2836BF217F5742877F9DD0BE56F18352" Guid="*">
+                <File Id="filB9BF327D6EFD963B632D6C1F63C72A78" KeyPath="yes" Source="$(var.SourceDir)/share/locale/is/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirB44BE206875BF5A8F34B13C35C5498B5" Name="it">
+            <Directory Id="dirE6C51DAB065FF9A8A80719EB2B6A62B0" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpFCBD2F42568E86B77AF85D4C611DE2DF" Guid="*">
+                <File Id="fil0C5550358E695E8F933D57FF4A95F564" KeyPath="yes" Source="$(var.SourceDir)/share/locale/it/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirA8617ED97BE7F5E3ED785F1056FA7AE2" Name="ja">
+            <Directory Id="dirDE1396E4682426EB7DF288AD1D8A9A1C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp43002227BF2C7E9ED391AE75BB26B4A5" Guid="*">
+                <File Id="filD731D024D01F822504F2F9E695ED37EA" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ja/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir0524EECD713AB7689FC7246602CFB00C" Name="ka">
+            <Directory Id="dirEC8D2DBA3FCE21A5577E2B5B99E5DAE6" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp183BDFEC5A323A63EDBBCD62F1AD41DF" Guid="*">
+                <File Id="fil017270C701033040AB0B122DF7190AF4" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ka/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir42FA1862C279069A5AC131DAD6BDC94E" Name="kab">
+            <Directory Id="dir6BD07BA86E66B35DECC12AC1FA9F499A" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE085E9506D5BE0B026BA9B23C429B267" Guid="*">
+                <File Id="filB6E9828717911F935E09DEAAACB09A2B" KeyPath="yes" Source="$(var.SourceDir)/share/locale/kab/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirC6B25EC5AA46C231AD5D110FCC52F154" Name="kk">
+            <Directory Id="dirC669711CB5719925F6FC007CB8264288" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp8FEC6223BC90F9E4A08E970869174B50" Guid="*">
+                <File Id="fil837A66B31EF82F2774A727B7926F3C0C" KeyPath="yes" Source="$(var.SourceDir)/share/locale/kk/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirBF67EE05EC46BF2C8A4697767BCEBDC8" Name="km">
+            <Directory Id="dir74D6459D6191E3FED9F4A25F0F18CD2D" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp18E59C2518448D32CC1681CCA3E37E83" Guid="*">
+                <File Id="fil24960CEF8606AFFBA5F619DD7D761115" KeyPath="yes" Source="$(var.SourceDir)/share/locale/km/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirE76BB14768EC65DFEBF110817788E822" Name="kn">
+            <Directory Id="dir1ED454546197DF5C900A20AE2FFC0281" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp0AF70A0D33057D434B18272ED7DF0228" Guid="*">
+                <File Id="fil980BA832436E58BF17C3E423A04D8084" KeyPath="yes" Source="$(var.SourceDir)/share/locale/kn/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2CA024E4C4CB0BC859E33AEBF95BAC67" Name="ko">
+            <Directory Id="dirEA296759137409D16B92CD17439375C8" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp48635DF2455905D0500F3E89322B9696" Guid="*">
+                <File Id="fil6FF3B6ACB309020E83BACBB46BEF19BE" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ko/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir2582BB490412963879E769651FD861A5" Name="ku">
+            <Directory Id="dir98DB6D458A083D4ACC6A706B714BDFC2" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpBC3CDB641F3A35EF9DB856F4C3F8D34D" Guid="*">
+                <File Id="fil32CDB17DD678DB709EF953C3ED0609BB" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ku/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir840B4F8C845434018B7ED06A17A2ACA9" Name="ky">
+            <Directory Id="dirBEAE606910DAA30391A9AA40884A2B3C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp3EC5AF395B1A5AA8EBB14E4332506EC0" Guid="*">
+                <File Id="fil21E35A148EF2C2D0E38E1B1C8DF11233" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ky/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir8AC29577B7E181E5B7FD671B6012ACC6" Name="lg">
+            <Directory Id="dirF02BBAB896476A2BC725F6439757CA74" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp3BBEA32E2A09A1D8EAB11C490C942A6E" Guid="*">
+                <File Id="fil292B14BACA1F461D925D6D0AB51F29D7" KeyPath="yes" Source="$(var.SourceDir)/share/locale/lg/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir5437C2496EA6BD589F195AEF1CEABC22" Name="li">
+            <Directory Id="dirBF4D5D94C40CA4766F3EA79FDB085EF5" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp0702D8D930ED884B7265DF5D90CF0E4B" Guid="*">
+                <File Id="fil0DBCEE97E805674EF27C856C5E058C1B" KeyPath="yes" Source="$(var.SourceDir)/share/locale/li/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirDD94CBA359112979FC3BDCDD55CDBC56" Name="lt">
+            <Directory Id="dir38D8101D3D3848048B2C5638E2F6CE80" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp29D28B1A0F267F951748DC93D570B12E" Guid="*">
+                <File Id="fil9A90AC64C3BA70AD0BDBCEB1B6646368" KeyPath="yes" Source="$(var.SourceDir)/share/locale/lt/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir21C4091E6A7E18D27156A2895EB57606" Name="lv">
+            <Directory Id="dir10AF173F633A196E9EC7E2A7FF82869A" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp8127F2C5988FF8259BE23020837534B2" Guid="*">
+                <File Id="filAE795E706094677C628DF29C4CE704AF" KeyPath="yes" Source="$(var.SourceDir)/share/locale/lv/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirE43FBAFEDC2E0726621C9E300A418C94" Name="mai">
+            <Directory Id="dirF0406EA113953A04BC37D46C47595DA8" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp91AD37CC8BA9DF8570745A851899C331" Guid="*">
+                <File Id="fil9B8B98D0C945094A72017C536256A5FB" KeyPath="yes" Source="$(var.SourceDir)/share/locale/mai/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir652073915127D8CEA16DB232996A9FFD" Name="mi">
+            <Directory Id="dir3BA35C158AD2B8320821516BCB4E4DDE" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp53BA41CA0370129DE1F8FE80CC863608" Guid="*">
+                <File Id="fil59B9D29BAAFCA7D6FEA27397B76B7C42" KeyPath="yes" Source="$(var.SourceDir)/share/locale/mi/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir89B7B0C9711437ADD3DB0E7113246033" Name="mjw">
+            <Directory Id="dir7ED7392FB8A3612D8EF3AE9C46EF8FD4" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp6636D314051162949C4337FEA6C1C994" Guid="*">
+                <File Id="fil9AE1669B81122CA7FF3D6AFD9169BBCE" KeyPath="yes" Source="$(var.SourceDir)/share/locale/mjw/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir761CE599168681E89F3E153E5CD044E2" Name="mk">
+            <Directory Id="dir6A0FF0C50C4C04F3A5F8F32D03D088EE" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpFC6E311A33238C46C500BBFFE023736E" Guid="*">
+                <File Id="fil1B00520984224B98E7D8D6FBD09DA5AC" KeyPath="yes" Source="$(var.SourceDir)/share/locale/mk/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir4F2793DA33913447E2B785E35606207A" Name="ml">
+            <Directory Id="dir55101D9E7AE297651120F715FF75F129" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp87C800604B821C50A2A42957E2F14549" Guid="*">
+                <File Id="filB58CE4120326E1D8F43C1867EEDA8578" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ml/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir89D0356AC80AB01559630B28E3A35A82" Name="mn">
+            <Directory Id="dirD21E6085AB5AF7A2CF96B6498B3A1EAC" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpDFF8279317BE2C108B36136137A4290D" Guid="*">
+                <File Id="filDA626071BF9A3602044ED0A4E2FB3698" KeyPath="yes" Source="$(var.SourceDir)/share/locale/mn/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir72D019076E880F0204979C07E3220C5D" Name="mr">
+            <Directory Id="dir526B360073186B1B3D7644C24CBCA95B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpDDF3E38DBE330F13BBEF1C3ED3C611AB" Guid="*">
+                <File Id="filACBF1D902956E63A0618B06D84EEA599" KeyPath="yes" Source="$(var.SourceDir)/share/locale/mr/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir5DBA39C769827F4E8F7B7ABBF26E6EF7" Name="ms">
+            <Directory Id="dirE9D4A1EA84EC4FB78FAD999D4D628CFC" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp75DCECC9340C6FE7B8AB226097488204" Guid="*">
+                <File Id="fil76672748C4FD331D0742D07E90B87FC3" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ms/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir8927513E2C117A2CBD5098251A0838E1" Name="my">
+            <Directory Id="dirC112B278D86B8F1FD38B1779B42CD8AD" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpC483454BBDB379F0A90E61FFA5C56963" Guid="*">
+                <File Id="fil061CD899BA746B4AA92873C6EFE32F60" KeyPath="yes" Source="$(var.SourceDir)/share/locale/my/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirB2262EEC746492902B4E7B475BA1785E" Name="nb">
+            <Directory Id="dirFAD1889072F09892BE81F3A05A474C9F" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp79DE8948466490FBD1F9FC1584B83788" Guid="*">
+                <File Id="fil54A4A25B937C3F841B2DCB2CB190AEC0" KeyPath="yes" Source="$(var.SourceDir)/share/locale/nb/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirC403CDF879AF99F442CE6970A3B46B5B" Name="nds">
+            <Directory Id="dir43C50FC2C136D1D54B1AAC34340F6F88" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp7F9474D684FB0B9317B1A79E0BEFE78B" Guid="*">
+                <File Id="filA783C0C2404671DEB24047D251FDA542" KeyPath="yes" Source="$(var.SourceDir)/share/locale/nds/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir9647B79B18B0748681E2A0B53AAE589A" Name="ne">
+            <Directory Id="dir19899642BE36118B9378EAC0DBF01378" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpCDC99DCC372EDF555B4D4ADB88704E69" Guid="*">
+                <File Id="fil1B8590E001730CB5A46B01E4EEE74789" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ne/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir0699AAA39894359EC83AB42B5E8863E8" Name="nl">
+            <Directory Id="dirC9F22BE4CE66AE7DE8FF0BCDB3150DC6" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp0BB8BB7C1568419621531839E5080871" Guid="*">
+                <File Id="fil157F1306E8BF34F4D9F31A179A5ED307" KeyPath="yes" Source="$(var.SourceDir)/share/locale/nl/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirFEE8363BA281A196779C4901715D4946" Name="nn">
+            <Directory Id="dir8D48F1445E334CF552A5779E71B766D4" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp5DD4A3FE4F689CD624E34FD16EAC9D8F" Guid="*">
+                <File Id="filA8A9619E93F4DEF22F264A2E83592F05" KeyPath="yes" Source="$(var.SourceDir)/share/locale/nn/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir03406F56D72CC58824072428725955E4" Name="nso">
+            <Directory Id="dir93F0CEDC91D173AE53779C4483338610" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpD8B21DDCB52CFEDE4D9A34ADF7029088" Guid="*">
+                <File Id="filAF0D4A8AB7B5B99B88ECF845A8E45021" KeyPath="yes" Source="$(var.SourceDir)/share/locale/nso/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir639893CE7E54E6FA129FE70F5623B513" Name="oc">
+            <Directory Id="dir4C9E026CF0393FF9F4B99FF904CEC915" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpAC534479A1FA6C18CE8C0393A592C87A" Guid="*">
+                <File Id="fil3B5B09EFC223178D14FE1C0F28F9E2EE" KeyPath="yes" Source="$(var.SourceDir)/share/locale/oc/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir7EFF52E32B6B010B43B6CF6F24A9C49A" Name="or">
+            <Directory Id="dir9C7BEA17F20B26B48CBC2C05EC5ACA2D" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp38AC1769677B889A3DE8A03A064B9371" Guid="*">
+                <File Id="fil3DD5E69D6E9CF19BFAD3C4E4EFADB70A" KeyPath="yes" Source="$(var.SourceDir)/share/locale/or/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir0F58D52B049BD798026FE1CA93C8E25A" Name="pa">
+            <Directory Id="dirF048001CA18B022EE0FB830A71D38612" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp0D2302656E3651B51D1CC9952FE7C7F3" Guid="*">
+                <File Id="filF576C1F24457E4FACC0269B9EA62BFA2" KeyPath="yes" Source="$(var.SourceDir)/share/locale/pa/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir100D19D245E0708399F5D8832E154E0A" Name="pl">
+            <Directory Id="dir019147A755F56C7C2E20A774F5FEB5B9" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp16562363E1F26D6AB2E103840FBAD4BF" Guid="*">
+                <File Id="fil0051F0527B0C77EBCA16EFF36AB155E6" KeyPath="yes" Source="$(var.SourceDir)/share/locale/pl/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir28B5118882C3917772A707832DB9A9C2" Name="ps">
+            <Directory Id="dirBB4026C407E5A336D93311EF5041A75C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp9136C5826592A390F17E8A39520C39A1" Guid="*">
+                <File Id="filC52C0665F8F2D827E14D54332E0F2D17" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ps/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir4E371B1A35B1ABE1FA05F11420A5F7DA" Name="pt">
+            <Directory Id="dir551C439EB2A8FB84C23E9C129298D128" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp5FF25E05F262FB77AB828DEC89F790DE" Guid="*">
+                <File Id="fil6E13F11D05D5E930AEFF729F45F15A29" KeyPath="yes" Source="$(var.SourceDir)/share/locale/pt/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir385A4B0598EC438D71EC4A59336697E5" Name="pt_BR">
+            <Directory Id="dir347D6B7565A281852446376E1EDD3125" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpF4A16FA9994CF744FAC5F150E80C5654" Guid="*">
+                <File Id="fil5D440AF3CBD243A48136F61CA3BB5817" KeyPath="yes" Source="$(var.SourceDir)/share/locale/pt_BR/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir00AB31F60923190224908263694310E3" Name="ro">
+            <Directory Id="dirA625A38C19B51199BAF709268E743644" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp5DEC1A2F760A08C1265A5F895DC606E7" Guid="*">
+                <File Id="fil5BE68DB7E3820CB25DC3B8A37DE82615" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ro/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir21F6E3095675920489BD0B360EF6FD5C" Name="ru">
+            <Directory Id="dirC40A12F85E58F3617C0AF3D12A12AB5D" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp22C3D391D4EBD66EB311B35A098D910B" Guid="*">
+                <File Id="filA9C3B62531A71E9AE3D3594860DCD456" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ru/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir27CDA4957C2145C23E4AF6307A62466F" Name="rw">
+            <Directory Id="dir381B7963429C4F50330D4A050BF49771" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp3976D2039A1B958758B6F5215AA4CA26" Guid="*">
+                <File Id="filF0F2466017091E3EE6B34DF4B6F10847" KeyPath="yes" Source="$(var.SourceDir)/share/locale/rw/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirE42756BBFDEFE37685F66B8DBFE8FE8A" Name="si">
+            <Directory Id="dir295AE58C171C6DC9D5AF1C1BA9B8F8A1" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp4AD4A4DA53AA544FE2DE963C9F905BCC" Guid="*">
+                <File Id="fil3E6464DC56DCCDAB319B408CEF4A272D" KeyPath="yes" Source="$(var.SourceDir)/share/locale/si/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir77E7DCF529092BAC77F3875D62016261" Name="sk">
+            <Directory Id="dir34A2FECBF3BAA75A70D8AB3FA1028A21" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpCFA131C973D4DFC5C7C41D386F40685B" Guid="*">
+                <File Id="filD8F8695DC8B18D60C0812D4C268B2CAE" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sk/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir6380A092DD6DAEC0264869C84EDCD3D1" Name="sl">
+            <Directory Id="dir1B727B2BE5483DB2D4F7D21B00661EBF" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp43A035F2A997BC31715951812135AF09" Guid="*">
+                <File Id="fil24DE2AAF8A46DC56BA8026DCD256B4E6" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sl/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir7945CC54EC2CC1284EB3039BF859FB70" Name="sq">
+            <Directory Id="dir6A8DFE986291BF6E4A5E71C3D9D9F581" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp9FB168263979F15A90F6AF1C34531593" Guid="*">
+                <File Id="filDB530FFBBC0A32A91C6507FBC40694E0" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sq/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirA51D96033107215F9616CEB529EB7185" Name="sr">
+            <Directory Id="dir5F4B2AA6C3D8441468F8A98E00B5C317" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpDDD1C6D5428174CBC33396048BDEE43F" Guid="*">
+                <File Id="fil992CC8A63D651FDAE036E679103204C9" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sr/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir1BBBEF1F5F6A3FC65D073182A0137459" Name="sr@ije">
+            <Directory Id="dir69C41183AEC00CED516BD8783CC4424C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpEE0D2358CD9F48E632AE54846225FE25" Guid="*">
+                <File Id="filD520BE9A615DD47AD53A33E6BA260E3D" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sr@ije/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir17DC20DD9A897185580584D82C867900" Name="sr@latin">
+            <Directory Id="dirEC8F99F9694B939677467347427BFC4E" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpBB976B2D3AA28616D9A1756A117E728C" Guid="*">
+                <File Id="fil21E6FFF111E76B375A153D231EC2D629" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sr@latin/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirCB234DEDB27B105F881272AF78AD72E3" Name="sv">
+            <Directory Id="dir04854BFFD74B6AC51BAB91342632A216" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp6E8086316FBCEABC26309E3558FDD76E" Guid="*">
+                <File Id="filD3B1094F894D6F017E8381B9DFB2B238" KeyPath="yes" Source="$(var.SourceDir)/share/locale/sv/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir6633331C392874BD923DD423C0945DAD" Name="ta">
+            <Directory Id="dirC7455705B886483648F02B8EF5E27870" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp87C6545D08674741A719EABC05E035DE" Guid="*">
+                <File Id="filFAE7C7F412CDB07EE686C59DC7EB50E7" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ta/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirD6BA8FBD938CEDF9EB1E6B1873F372F8" Name="te">
+            <Directory Id="dir4F11C17E0F5330E38323A7CAB64BF2BE" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp727F75818528E1E31A5DDF607734D3D0" Guid="*">
+                <File Id="fil2E424DE53251DF7AFB00A8E8B00F81C7" KeyPath="yes" Source="$(var.SourceDir)/share/locale/te/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir9A992FC6A14E2E762408F1D982C00F96" Name="tg">
+            <Directory Id="dir01B4CEC7821748DBEC449597A52C9BDC" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpADF4F4BB75666FFE800E8735FB046B77" Guid="*">
+                <File Id="filFAC5FFEA052690168346AA51A82832D4" KeyPath="yes" Source="$(var.SourceDir)/share/locale/tg/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir1D1867D471CC8912BB81777A4755AB45" Name="th">
+            <Directory Id="dirAFA81EF718C8FFA9699354F8F9572C06" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE85467EDB91962DD8F7A194AC9550D0A" Guid="*">
+                <File Id="fil25E9C2E566EAC2D00B60E285715EF8EA" KeyPath="yes" Source="$(var.SourceDir)/share/locale/th/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirA3672FC0D51914EA6C7189490063B894" Name="tr">
+            <Directory Id="dir55E56A6DDA4CB16A938693F594CAB358" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp326DF01B55AC8FA016FF13AA168B8109" Guid="*">
+                <File Id="fil360A7FC9748C1E63C515EAE6E22C240A" KeyPath="yes" Source="$(var.SourceDir)/share/locale/tr/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir7A850903B30B84D3AFD69C5EE32AE446" Name="tt">
+            <Directory Id="dirC9965915E5E022EACCFD5910E131A174" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpC3C2562F4D523482356A1D27610768F8" Guid="*">
+                <File Id="filD72C5269C848F72F162E88701B46BC2B" KeyPath="yes" Source="$(var.SourceDir)/share/locale/tt/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir9C3D0667B7C88458F9B60BDA183E89DB" Name="ug">
+            <Directory Id="dir8E17EBBEB92A8E898F3B12CB6FAB9AFB" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpFA24C81089022FA3C7E2D66C030430C6" Guid="*">
+                <File Id="fil434F3220011681B753D3B6F3588A66CE" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ug/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir77661230C1D139BB1F6529275F0A4DE4" Name="uk">
+            <Directory Id="dirF2369C23670694C7ECAA78C87791E1A3" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp3AEF752D0E65FA508BF26151DB62B360" Guid="*">
+                <File Id="fil5CDF5442BED0A9806D1B3B1092C4C6FF" KeyPath="yes" Source="$(var.SourceDir)/share/locale/uk/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir077A88C7414A275A8EB015C0555915CB" Name="ur">
+            <Directory Id="dir1795B3983E479692815053E752C815D4" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE70D529E0FA080866DCB4A60FCE7A9EB" Guid="*">
+                <File Id="filABB77620062C34390B355E9E8A2198AC" KeyPath="yes" Source="$(var.SourceDir)/share/locale/ur/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir16796F368AE0F9773EC47AEB2B80996A" Name="uz">
+            <Directory Id="dir181F806C658713117679868ABFA77582" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp160085BBBB6DD1EC420B125CC16AC771" Guid="*">
+                <File Id="fil73FF8EAA668C41393893838F39108B78" KeyPath="yes" Source="$(var.SourceDir)/share/locale/uz/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirFF772F58D5D121CF14B9368278603464" Name="uz@cyrillic">
+            <Directory Id="dirDF3C184F2061F7B75175957620C6A2F1" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpF59663BF6C7D15D8C02929E271033AA4" Guid="*">
+                <File Id="filEEB9202008D694343C4CAAD6431A9E2E" KeyPath="yes" Source="$(var.SourceDir)/share/locale/uz@cyrillic/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir5976B915B9CD6287B034960303C98710" Name="vi">
+            <Directory Id="dir7E4F31907A9079A6F0CB47B0F972F308" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp09AA2F2D390E4322779DC1B292C34ABA" Guid="*">
+                <File Id="filDCD3F251D6C0B48AB5D8E6B260133657" KeyPath="yes" Source="$(var.SourceDir)/share/locale/vi/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirCBC7E1616EB3444199D225976F88081D" Name="wa">
+            <Directory Id="dirE6FC5D86090F128AAF258166C1A3F30B" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpBE7FDEBB8D78BCFA1787F53AD3F03D50" Guid="*">
+                <File Id="fil84D064E8ACC735DC4D862FBF860A35D7" KeyPath="yes" Source="$(var.SourceDir)/share/locale/wa/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir62F46A345319F21ED9EAD764B24A65CB" Name="xh">
+            <Directory Id="dirBDBE8336C278962D5FE347F581794C9C" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmpE5435452C717B5DE63DDE9C70B1AA1F2" Guid="*">
+                <File Id="fil4D6B4800DAED7E807A84108D9F7EE0BD" KeyPath="yes" Source="$(var.SourceDir)/share/locale/xh/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dirD84BD1F4D3BA87FAE6C5FDEE6938A118" Name="yi">
+            <Directory Id="dirB87E258AC61523EADEDCCD18E66DCC80" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp9F3048197BC7A8661F272A49BD17D5F4" Guid="*">
+                <File Id="filF7AC5DD51F2B565C8C071E267CAEF951" KeyPath="yes" Source="$(var.SourceDir)/share/locale/yi/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir18A95E8B26846A45D051DAD3DB18BA13" Name="zh_CN">
+            <Directory Id="dirC88AA518577822E7422489D85E45B895" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp1F89FC4F6D71EEE5BEFB4ACCCBABB0A4" Guid="*">
+                <File Id="fil3FEAFAC75CD425DEDA8AB5409EB04B4F" KeyPath="yes" Source="$(var.SourceDir)/share/locale/zh_CN/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir01844C807A3F49BDB1028052A22817C2" Name="zh_HK">
+            <Directory Id="dir7BDB38DC828A4C6740619B657BF31A85" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp0A1C074A548472816641CDE74F2C488B" Guid="*">
+                <File Id="filEE79EA37847DEF7138372943770D990C" KeyPath="yes" Source="$(var.SourceDir)/share/locale/zh_HK/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+          <Directory Id="dir978F8E44841719EC2A620FA8093D2DFD" Name="zh_TW">
+            <Directory Id="dir145A62D5D21671B0255C9A65A37CA33A" Name="LC_MESSAGES">
+              <Component Win64="$(var.Win64)" Id="cmp5635E1F17457ADA1F1C9A6F14D180F7A" Guid="*">
+                <File Id="fil34DED7C195C15ED2ABCE6757B9230DF1" KeyPath="yes" Source="$(var.SourceDir)/share/locale/zh_TW/LC_MESSAGES/gtk40.mo"/>
+              </Component>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </DirectoryRef>
+  </Fragment>
+  <Fragment>
+    <ComponentGroup Id="CG.gtk4">
+      <ComponentGroupRef Id="CG.cairo"/>
+      <ComponentGroupRef Id="CG.gdk-pixbuf"/>
+      <ComponentGroupRef Id="CG.glib2"/>
+      <ComponentGroupRef Id="CG.graphene"/>
+      <ComponentGroupRef Id="CG.gstreamer1"/>
+      <ComponentGroupRef Id="CG.gstreamer1-plugins-base"/>
+      <ComponentGroupRef Id="CG.gstreamer1-plugins-bad-free"/>
+      <ComponentGroupRef Id="CG.libepoxy"/>
+      <ComponentGroupRef Id="CG.pango"/>
+      <ComponentRef Id="cmp64080060268C42ED3DC88E75E1EB7010"/>
+      <ComponentRef Id="cmp3D7316A1AB84168C2CA6D42CE833DE1D"/>
+      <ComponentRef Id="cmp9A4362739BB909AABF90FD23658AB54F"/>
+      <ComponentRef Id="cmpA5E8066EC8FC5E8F2E7EC710BA137BCB"/>
+      <ComponentRef Id="cmp043C5BFAF0219E2FC0BF4664475CCDE9"/>
+      <ComponentRef Id="cmpABB951FEB3216D8B8D725C8FAFCB46CE"/>
+      <ComponentRef Id="cmp9049F10965E0C7FC9B8230CAED5C9411"/>
+      <ComponentRef Id="cmpB865BC6E672BB459BE5DEA6FF2D358CB"/>
+      <ComponentRef Id="cmpDE48F9369EDA071E42B93AF73A229D06"/>
+      <ComponentRef Id="cmp04E5070DDEF660C05386FDAC1CA3A30B"/>
+      <ComponentRef Id="cmp97DE8802776092B3AE4A29438D4716A3"/>
+      <ComponentRef Id="cmp6E032721A2A1DCA15CA8B3CDCD0BDDC7"/>
+      <ComponentRef Id="cmpC9DB8C4A971C8FD8A214DED59290DA87"/>
+      <ComponentRef Id="cmp6C62E091C9FF0E619A9836FB85D81A7A"/>
+      <ComponentRef Id="cmp67C2C2AC46A25812C15D093847B6CA78"/>
+      <ComponentRef Id="cmp2A45D28067BB8B507B238BBEA31D2568"/>
+      <ComponentRef Id="cmpEC5864159EE13816B503EFAF643D79A2"/>
+      <ComponentRef Id="cmp513DB909340F586944E5E4A1E82FE199"/>
+      <ComponentRef Id="cmp8852A956AED73C62E6F7128C0A769121"/>
+      <ComponentRef Id="cmpE247476EE3A4E39411968A8247F953A2"/>
+      <ComponentRef Id="cmp7463F7F062B4900EA6B9F5C47C158CC5"/>
+      <ComponentRef Id="cmp52FDAD38DBCE216A91471E5E47B9ABF5"/>
+      <ComponentRef Id="cmp50125EE903CB9CA579A50CE98C6457AE"/>
+      <ComponentRef Id="cmp5B22E42602F60729EF195D8D09FE50A7"/>
+      <ComponentRef Id="cmpDDB49DBB5FD10F337C4CF04FCCA30E69"/>
+      <ComponentRef Id="cmp366A41851783D435C7BFD0B9E55DC750"/>
+      <ComponentRef Id="cmp7F7F024A3802A95952E370BA600533BD"/>
+      <ComponentRef Id="cmp7BC1D98AAC532C85050FCE56715A0DF4"/>
+      <ComponentRef Id="cmpDE960145E9CFE85AA0175F2C1E5C371C"/>
+      <ComponentRef Id="cmp949EAA16601BA5EDE82228A3B041C17A"/>
+      <ComponentRef Id="cmpAC38F32C3B67E171239AE2C47BFD549B"/>
+      <ComponentRef Id="cmpDC3A3C7A11F5F48481A0707AD7AF9791"/>
+      <ComponentRef Id="cmp4971902A9B5630622F701EA2C745ACCB"/>
+      <ComponentRef Id="cmpA75E9170E053B4A2B7CEFDB347179502"/>
+      <ComponentRef Id="cmp1FCEBD8480FE8002D2356B2B3A350941"/>
+      <ComponentRef Id="cmp084F9F0CE70391C113D172435B5000B9"/>
+      <ComponentRef Id="cmpE884792C21C6CDC3CBE24ABD627BBC82"/>
+      <ComponentRef Id="cmp4C5F1DDC22E4D2AF2B498AEA9B97F26E"/>
+      <ComponentRef Id="cmp83FAE84FE81D50FDB48F09F48D4E7DC0"/>
+      <ComponentRef Id="cmpAE80204C50AA2EC27569B9008655D152"/>
+      <ComponentRef Id="cmpEC3A1275C96385C5905284C1D6FB7111"/>
+      <ComponentRef Id="cmp20120CEB5AEB4C6A8B9063A8C95EA82F"/>
+      <ComponentRef Id="cmp839D46AAF3D42C109ECB919141483130"/>
+      <ComponentRef Id="cmpCBE12909DF8C3A28B789F0D06DBF4C40"/>
+      <ComponentRef Id="cmp45BE989C7CEB9632D5BFABB3B3B4D5FD"/>
+      <ComponentRef Id="cmpEE5C60DA7D7BADB359799593ABEC1575"/>
+      <ComponentRef Id="cmp0C1DA4CA38F06690AC476DB80A5A697A"/>
+      <ComponentRef Id="cmp5F4809A8096BD7EC47AAD21CD1D21573"/>
+      <ComponentRef Id="cmpB38DB24F30EEB9E4A424F82F09A1C383"/>
+      <ComponentRef Id="cmpE82745B0A4EFDF9D9C03ABCE6E18E3CD"/>
+      <ComponentRef Id="cmp91CA9F402FED87FB74E30CFC65EAB425"/>
+      <ComponentRef Id="cmp422033614545C4EC9E2C4147A73D02C5"/>
+      <ComponentRef Id="cmpAF980E9B82F545C5DCCAA4F854FA2629"/>
+      <ComponentRef Id="cmp30DDBEE3BC526EBFB1889577DDE26166"/>
+      <ComponentRef Id="cmp14FF5AF9422F420D7B5DF2E4F1E78B65"/>
+      <ComponentRef Id="cmp277FBA9D8D1448D07C0426E1D3B36A74"/>
+      <ComponentRef Id="cmp742BF7CE5397816AE6DD3BC5688A3ECB"/>
+      <ComponentRef Id="cmp9ACD76068FDE25BCF60F92FD2732378A"/>
+      <ComponentRef Id="cmpE0CB048265CCFF65ABBC45D47EDB9B66"/>
+      <ComponentRef Id="cmp26DF290182E8B2EA66AF4694F55618C2"/>
+      <ComponentRef Id="cmp7F989F5A7E6C8C1544C4669A7834D4B6"/>
+      <ComponentRef Id="cmp267225628AA6BB724858F4B2FCD4AC48"/>
+      <ComponentRef Id="cmp7066F8E91DF4D6D2E8D302BFFE3E6310"/>
+      <ComponentRef Id="cmp11B87E7E42C627B53291825A9F294BB7"/>
+      <ComponentRef Id="cmp45E53DF8681A67FE9AC4CD936FE320A7"/>
+      <ComponentRef Id="cmp269800883ECF516193F464FEBA7C7C91"/>
+      <ComponentRef Id="cmp7B1B35A5A8C03E79C830C5F8BBCD3C83"/>
+      <ComponentRef Id="cmpBACB5D742B68988319047C5CC26F78AB"/>
+      <ComponentRef Id="cmp79D6034823813A049BBA1C7B7820A0F8"/>
+      <ComponentRef Id="cmpD25DD6165EFC80EB46C99235CA128695"/>
+      <ComponentRef Id="cmpA2437035468FB5E7E925DD2B296AACAD"/>
+      <ComponentRef Id="cmp9FE943B9D228898F3B0D5555110CF668"/>
+      <ComponentRef Id="cmp489A1FEECFE0DDEF49F7462FA92649F1"/>
+      <ComponentRef Id="cmpF31F93FE0ABE3F3AB0BA12DC1CE0EC21"/>
+      <ComponentRef Id="cmpBFE3B83531F36F368F2C7F9E73CF5A1D"/>
+      <ComponentRef Id="cmpFB790AF5C49303D80A264551F09F47F3"/>
+      <ComponentRef Id="cmpE7FC0EB7654E3F22F0AC247CB2C3E44F"/>
+      <ComponentRef Id="cmp3FFD579FF20D0625F8B3DF19E0FE7CB0"/>
+      <ComponentRef Id="cmp858FD45ADC93F2688976F6BB0627C3C5"/>
+      <ComponentRef Id="cmpB3F9B4D67E183A1D593AF31A12CF20A4"/>
+      <ComponentRef Id="cmpD96A43AA2FC70E6F56A8F569357A08F6"/>
+      <ComponentRef Id="cmp26A8E70A7C0BF64F3B0F986793D9E36C"/>
+      <ComponentRef Id="cmp8EBA0D63866137B0B9044A0824203A9D"/>
+      <ComponentRef Id="cmpE83AD1027BAE87C2E0D00A83D2C95352"/>
+      <ComponentRef Id="cmp11D8FCD1AC34BD10CAEAB86577A7BC34"/>
+      <ComponentRef Id="cmp42257C56F226C7F25CBBF3CBB181B6FC"/>
+      <ComponentRef Id="cmpEF1E2E28D17AE9701E507F04F81E72A6"/>
+      <ComponentRef Id="cmp88FF2418AE87E1FF4C957DAF698577C6"/>
+      <ComponentRef Id="cmp62EB49E613C46C83641E7E939FB1F2F4"/>
+      <ComponentRef Id="cmpB4C056CDC34F173CBFBC8323416D99CA"/>
+      <ComponentRef Id="cmpDA9B723988EF27D55EADF88E79CE6ED1"/>
+      <ComponentRef Id="cmp848C21418A07AE7A19B7807853545865"/>
+      <ComponentRef Id="cmp61BA3EBF8F18CBF781050FAA807B9EF6"/>
+      <ComponentRef Id="cmpE0C59D370C1A7C56A1C4DBEAE900FBDB"/>
+      <ComponentRef Id="cmp2836BF217F5742877F9DD0BE56F18352"/>
+      <ComponentRef Id="cmpFCBD2F42568E86B77AF85D4C611DE2DF"/>
+      <ComponentRef Id="cmp43002227BF2C7E9ED391AE75BB26B4A5"/>
+      <ComponentRef Id="cmp183BDFEC5A323A63EDBBCD62F1AD41DF"/>
+      <ComponentRef Id="cmpE085E9506D5BE0B026BA9B23C429B267"/>
+      <ComponentRef Id="cmp8FEC6223BC90F9E4A08E970869174B50"/>
+      <ComponentRef Id="cmp18E59C2518448D32CC1681CCA3E37E83"/>
+      <ComponentRef Id="cmp0AF70A0D33057D434B18272ED7DF0228"/>
+      <ComponentRef Id="cmp48635DF2455905D0500F3E89322B9696"/>
+      <ComponentRef Id="cmpBC3CDB641F3A35EF9DB856F4C3F8D34D"/>
+      <ComponentRef Id="cmp3EC5AF395B1A5AA8EBB14E4332506EC0"/>
+      <ComponentRef Id="cmp3BBEA32E2A09A1D8EAB11C490C942A6E"/>
+      <ComponentRef Id="cmp0702D8D930ED884B7265DF5D90CF0E4B"/>
+      <ComponentRef Id="cmp29D28B1A0F267F951748DC93D570B12E"/>
+      <ComponentRef Id="cmp8127F2C5988FF8259BE23020837534B2"/>
+      <ComponentRef Id="cmp91AD37CC8BA9DF8570745A851899C331"/>
+      <ComponentRef Id="cmp53BA41CA0370129DE1F8FE80CC863608"/>
+      <ComponentRef Id="cmp6636D314051162949C4337FEA6C1C994"/>
+      <ComponentRef Id="cmpFC6E311A33238C46C500BBFFE023736E"/>
+      <ComponentRef Id="cmp87C800604B821C50A2A42957E2F14549"/>
+      <ComponentRef Id="cmpDFF8279317BE2C108B36136137A4290D"/>
+      <ComponentRef Id="cmpDDF3E38DBE330F13BBEF1C3ED3C611AB"/>
+      <ComponentRef Id="cmp75DCECC9340C6FE7B8AB226097488204"/>
+      <ComponentRef Id="cmpC483454BBDB379F0A90E61FFA5C56963"/>
+      <ComponentRef Id="cmp79DE8948466490FBD1F9FC1584B83788"/>
+      <ComponentRef Id="cmp7F9474D684FB0B9317B1A79E0BEFE78B"/>
+      <ComponentRef Id="cmpCDC99DCC372EDF555B4D4ADB88704E69"/>
+      <ComponentRef Id="cmp0BB8BB7C1568419621531839E5080871"/>
+      <ComponentRef Id="cmp5DD4A3FE4F689CD624E34FD16EAC9D8F"/>
+      <ComponentRef Id="cmpD8B21DDCB52CFEDE4D9A34ADF7029088"/>
+      <ComponentRef Id="cmpAC534479A1FA6C18CE8C0393A592C87A"/>
+      <ComponentRef Id="cmp38AC1769677B889A3DE8A03A064B9371"/>
+      <ComponentRef Id="cmp0D2302656E3651B51D1CC9952FE7C7F3"/>
+      <ComponentRef Id="cmp16562363E1F26D6AB2E103840FBAD4BF"/>
+      <ComponentRef Id="cmp9136C5826592A390F17E8A39520C39A1"/>
+      <ComponentRef Id="cmp5FF25E05F262FB77AB828DEC89F790DE"/>
+      <ComponentRef Id="cmpF4A16FA9994CF744FAC5F150E80C5654"/>
+      <ComponentRef Id="cmp5DEC1A2F760A08C1265A5F895DC606E7"/>
+      <ComponentRef Id="cmp22C3D391D4EBD66EB311B35A098D910B"/>
+      <ComponentRef Id="cmp3976D2039A1B958758B6F5215AA4CA26"/>
+      <ComponentRef Id="cmp4AD4A4DA53AA544FE2DE963C9F905BCC"/>
+      <ComponentRef Id="cmpCFA131C973D4DFC5C7C41D386F40685B"/>
+      <ComponentRef Id="cmp43A035F2A997BC31715951812135AF09"/>
+      <ComponentRef Id="cmp9FB168263979F15A90F6AF1C34531593"/>
+      <ComponentRef Id="cmpDDD1C6D5428174CBC33396048BDEE43F"/>
+      <ComponentRef Id="cmpEE0D2358CD9F48E632AE54846225FE25"/>
+      <ComponentRef Id="cmpBB976B2D3AA28616D9A1756A117E728C"/>
+      <ComponentRef Id="cmp6E8086316FBCEABC26309E3558FDD76E"/>
+      <ComponentRef Id="cmp87C6545D08674741A719EABC05E035DE"/>
+      <ComponentRef Id="cmp727F75818528E1E31A5DDF607734D3D0"/>
+      <ComponentRef Id="cmpADF4F4BB75666FFE800E8735FB046B77"/>
+      <ComponentRef Id="cmpE85467EDB91962DD8F7A194AC9550D0A"/>
+      <ComponentRef Id="cmp326DF01B55AC8FA016FF13AA168B8109"/>
+      <ComponentRef Id="cmpC3C2562F4D523482356A1D27610768F8"/>
+      <ComponentRef Id="cmpFA24C81089022FA3C7E2D66C030430C6"/>
+      <ComponentRef Id="cmp3AEF752D0E65FA508BF26151DB62B360"/>
+      <ComponentRef Id="cmpE70D529E0FA080866DCB4A60FCE7A9EB"/>
+      <ComponentRef Id="cmp160085BBBB6DD1EC420B125CC16AC771"/>
+      <ComponentRef Id="cmpF59663BF6C7D15D8C02929E271033AA4"/>
+      <ComponentRef Id="cmp09AA2F2D390E4322779DC1B292C34ABA"/>
+      <ComponentRef Id="cmpBE7FDEBB8D78BCFA1787F53AD3F03D50"/>
+      <ComponentRef Id="cmpE5435452C717B5DE63DDE9C70B1AA1F2"/>
+      <ComponentRef Id="cmp9F3048197BC7A8661F272A49BD17D5F4"/>
+      <ComponentRef Id="cmp1F89FC4F6D71EEE5BEFB4ACCCBABB0A4"/>
+      <ComponentRef Id="cmp0A1C074A548472816641CDE74F2C488B"/>
+      <ComponentRef Id="cmp5635E1F17457ADA1F1C9A6F14D180F7A"/>
+    </ComponentGroup>
+  </Fragment>
+</Include>
+<?ignore generated with msitools 0.106.189-f444-dirty ?>
+<?ignore build-native/tools/wixl/wixl-heat -i --var var.SourceDir -p /usr/x86_64-w64-mingw32/sys-root/mingw/ --directory-ref INSTALLDIR --win64 --component-group CG.gtk4 --require cairo --require gdk-pixbuf --require glib2 --require graphene --require gstreamer1 --require gstreamer1-plugins-base --require gstreamer1-plugins-bad-free --require libepoxy --require pango ?>

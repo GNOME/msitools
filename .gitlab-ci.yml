@@ -56,6 +56,8 @@ variables:
                 mingw64-gmp
                 mingw32-gnutls
                 mingw64-gnutls
+                mingw32-graphene
+                mingw64-graphene
                 mingw32-gsettings-desktop-schemas
                 mingw64-gsettings-desktop-schemas
                 mingw32-gsm
@@ -72,6 +74,8 @@ variables:
                 mingw64-gtk2
                 mingw32-gtk3
                 mingw64-gtk3
+                mingw32-gtk4
+                mingw64-gtk4
                 mingw32-gtk-vnc2
                 mingw64-gtk-vnc2
                 mingw32-gvnc
@@ -88,6 +92,8 @@ variables:
                 mingw64-json-glib
                 mingw32-lcms2
                 mingw64-lcms2
+                mingw32-libadwaita
+                mingw64-libadwaita
                 mingw32-libcroco
                 mingw64-libcroco
                 mingw32-libepoxy
