@@ -41,7 +41,7 @@ Provided tools include:
 
 - a Vala compiler (`valac`)
 
-- `bison` and `perl`
+- `bison`
 
 - GLib, GObject and GIO >= 2.68
 

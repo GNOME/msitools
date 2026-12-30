@@ -7,7 +7,6 @@ meson.add_dist_script('build-aux/meson-dist', meson.project_version(), meson.pro
 
 gnome = import('gnome')
 
-perl = find_program('perl')
 bison = find_program('bison')
 bats = find_program('subprojects/bats-core/bin/bats')
 glib = dependency('glib-2.0', version: '>= 2.68')

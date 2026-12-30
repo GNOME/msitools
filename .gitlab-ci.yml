@@ -17,7 +17,6 @@ variables:
                 glib2-devel gobject-introspection-devel
                 libgsf-devel libgcab1-devel
                 redhat-rpm-config
-                perl-XML-XPath
                 diffutils
                 mingw32-adwaita-icon-theme
                 mingw64-adwaita-icon-theme

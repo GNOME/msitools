@@ -270,7 +270,7 @@ def main(argv):
               f"incomplete; run `ninja -C {build_dir}` first", file=sys.stderr)
         return 1
 
-    # These are Linux Perl frontends, not Windows programs.
+    # These are Unix shell scripts, not Windows programs.
     for name in ("msidiff", "msidump"):
         path = root / "bin" / name
         if path.exists():

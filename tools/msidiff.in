@@ -78,6 +78,13 @@ More than one of -t, -l or -L may be specified.
 EOF
 }
 
+normalize_long_list()
+{
+    sed -E -e 's|^[0-9[:space:]]*([^[:space:]]+)[[:space:]]+[0-9]+|\1|' \
+           -e 's|^.*[[:space:]]\.$||' \
+           -e 's|([[:space:]])\./|\1|'
+}
+
 while true ; do
     case $1 in
         -t|--tables)
@@ -204,13 +211,11 @@ if $list ; then
 fi
 
 if $long ; then
-    find "$old/files" -ls | \
-        perl -pe "s|^(?:[\d\s]*)(\S+)(?:\s+\d+)(.+)$|\1\2| ;
-                  s|.*\s\Q$old/files\E$|| ; s|(\s)\Q$old/files/\E|\1|" | \
+    (cd "$old/files" && find . -ls) | \
+        normalize_long_list | \
         sort > "$old.files"
-    find "$new/files" -ls | \
-        perl -pe "s|^(?:[\d\s]*)(\S+)(?:\s+\d+)(.+)$|\1\2| ;
-                  s|.*\s\Q$new/files\E$|| ; s|(\s)\Q$new/files/\E|\1|" | \
+    (cd "$new/files" && find . -ls) | \
+        normalize_long_list | \
         sort > "$new.files"
     set +e
     diff ${diffopts:-$diffoopts} "$old.files" "$new.files"
