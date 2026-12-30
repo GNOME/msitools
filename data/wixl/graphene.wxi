@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?require glib2.wxi?>
+<Include xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <DirectoryRef Id="INSTALLDIR">
+      <Directory Id="dir164A89E3E7875D38ECD3C48CC0EE7895" Name="bin">
+        <Component Win64="$(var.Win64)" Id="cmp9166B42F3FE42F24226AEB702A889C57" Guid="*">
+          <File Id="fil5267DAEBCAD34A82BB72CCFC888B96DB" KeyPath="yes" Source="$(var.SourceDir)/bin/libgraphene-1.0-0.dll"/>
+        </Component>
+      </Directory>
+    </DirectoryRef>
+  </Fragment>
+  <Fragment>
+    <ComponentGroup Id="CG.graphene">
+      <ComponentGroupRef Id="CG.glib2"/>
+      <ComponentRef Id="cmp9166B42F3FE42F24226AEB702A889C57"/>
+    </ComponentGroup>
+  </Fragment>
+</Include>
+<?ignore generated with msitools 0.106.189-f444-dirty ?>
+<?ignore build-native/tools/wixl/wixl-heat -i --var var.SourceDir -p /usr/x86_64-w64-mingw32/sys-root/mingw/ --directory-ref INSTALLDIR --win64 --component-group CG.graphene --require glib2 ?>
