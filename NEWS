@@ -1,13 +1,46 @@
+v0.107
+======
+
+- !108, !114 wixl: add WixUI_FeatureTree and WixUI_InstallDir dialog
+  sets, with WiX-compatible UI sequencing, licensing and bitmap overrides
+- !90, !94, !125, !129 wixl: support reproducible builds,
+  Package/@Languages, Property/@Hidden, arm64, Package/@Platform,
+  DefaultLanguage and Property/@Secure
+- !76, !77, !92, !113 wixl: add CopyFile, RemoveFile, ServiceConfig and
+  FirewallException support
+- !84 wixl: add the VBScriptCall property, Error and inline Script custom
+  actions, and allow script custom actions to source from a Property
+- wixl: read File Version and Language from the PE version resource
+- !86, !111, !118, !122, !123, !127 wixl: improve WiX compatibility for
+  CPack input, fragments, includes, preprocessing, short names,
+  MajorUpgrade, external cabinets, MultiStringValue registry values,
+  case-insensitive enum values, Publish row ordering, sequence placement
+  and summary information
+- !114 wixl: write an ANSI code page in the summary information so that
+  Windows Installer can open packages built with Codepage=65001
+- !87, !115, !117, !126, !130 libmsi: fix string table and code page
+  handling, query error reporting, summary information timestamps,
+  0-byte streams, table row ordering, temporary rows and embedded streams
+- !114 packaging: build a Windows MSI release artifact with the
+  FeatureTree UI
+- !114 packaging: include wixl, wixl-heat and the libmsi introspection
+  data in the Windows package
+- !114 msiextract: build for Windows
+- !81, !116, !124 wixl-heat: add --require and --include, accept
+  trailing path separators and <?ignore?> instructions
+- !78, !87, !99, !100, !101, !102, !119 build: require Meson 1.4 and
+  GLib 2.68, add MinGW cross introspection support and fix compiler
+  warnings
+- !121 wixl: add a man page documenting architectures
+- !120, !128, !131 tests: extend wixl and libmsi coverage, make negated
+  output checks fail and add a PE version fuzzing harness
+- !80, !81, !83, !87 wxi: update for current Fedora MinGW packages
+- translation updates
+
 v0.106
 ======
 
 - !75 Support <Condition> inside <Feature> and <Component>
-- wixl: write an ANSI code page in the summary information so that
-  Windows Installer can open packages built with Codepage=65001
-- packaging: build a Windows MSI release artifact with the FeatureTree UI
-- packaging: include wixl, wixl-heat and the libmsi introspection data in
-  the Windows package
-- msiextract: build for Windows
 
 v0.105
 ======
