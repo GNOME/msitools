@@ -152,9 +152,14 @@ namespace Wixl {
 
         var data = string.joinv ("|", parts);
         long written;
-        var utf16 = data.to_utf16 (-1, null, out written);
+        var utf16 = (uint16*) data.to_utf16 (-1, null, out written);
         var bytes = new uint8[written * 2];
-        Memory.copy (bytes, (void*) utf16, written * 2);
+
+        /* WiX hashes little-endian UTF-16, independently of host endianness. */
+        for (long i = 0; i < written; i++) {
+            bytes[i * 2] = (uint8) (utf16[i] & 0xff);
+            bytes[i * 2 + 1] = (uint8) (utf16[i] >> 8);
+        }
 
         var checksum = new Checksum (ChecksumType.MD5);
         checksum.update (bytes, bytes.length);
